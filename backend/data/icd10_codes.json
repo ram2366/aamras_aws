@@ -1,0 +1,402 @@
+[
+    {
+        "code": "A00",
+        "description": "Cholera"
+    },
+    {
+        "code": "A01.0",
+        "description": "Typhoid fever"
+    },
+    {
+        "code": "A06.0",
+        "description": "Acute amoebic dysentery"
+    },
+    {
+        "code": "A09",
+        "description": "Diarrhoea and gastroenteritis"
+    },
+    {
+        "code": "A15",
+        "description": "Respiratory tuberculosis"
+    },
+    {
+        "code": "A33",
+        "description": "Tetanus neonatorum"
+    },
+    {
+        "code": "A35",
+        "description": "Other tetanus"
+    },
+    {
+        "code": "A37.0",
+        "description": "Whooping cough due to Bordetella pertussis"
+    },
+    {
+        "code": "A50",
+        "description": "Congenital syphilis"
+    },
+    {
+        "code": "A63.0",
+        "description": "Anogenital (venereal) warts"
+    },
+    {
+        "code": "A90",
+        "description": "Dengue fever (classical dengue)"
+    },
+    {
+        "code": "A91",
+        "description": "Dengue haemorrhagic fever"
+    },
+    {
+        "code": "A95",
+        "description": "Yellow fever"
+    },
+    {
+        "code": "B00.0",
+        "description": "Eczema herpeticum"
+    },
+    {
+        "code": "B05",
+        "description": "Measles"
+    },
+    {
+        "code": "B06",
+        "description": "Rubella"
+    },
+    {
+        "code": "B16",
+        "description": "Acute hepatitis B"
+    },
+    {
+        "code": "B17.1",
+        "description": "Acute hepatitis C"
+    },
+    {
+        "code": "B20",
+        "description": "Human immunodeficiency virus disease"
+    },
+    {
+        "code": "B50",
+        "description": "Plasmodium falciparum malaria"
+    },
+    {
+        "code": "B54",
+        "description": "Unspecified malaria"
+    },
+    {
+        "code": "B76.0",
+        "description": "Ancylostomiasis (hookworm)"
+    },
+    {
+        "code": "C18",
+        "description": "Malignant neoplasm of colon"
+    },
+    {
+        "code": "C34",
+        "description": "Malignant neoplasm of bronchus and lung"
+    },
+    {
+        "code": "D50.9",
+        "description": "Iron deficiency anaemia"
+    },
+    {
+        "code": "E11",
+        "description": "Type 2 diabetes mellitus"
+    },
+    {
+        "code": "E14",
+        "description": "Unspecified diabetes mellitus"
+    },
+    {
+        "code": "E40",
+        "description": "Kwashiorkor"
+    },
+    {
+        "code": "E41",
+        "description": "Nutritional marasmus"
+    },
+    {
+        "code": "E43",
+        "description": "Unspecified severe protein-energy malnutrition"
+    },
+    {
+        "code": "E50",
+        "description": "Vitamin A deficiency"
+    },
+    {
+        "code": "E55.0",
+        "description": "Rickets"
+    },
+    {
+        "code": "F10.1",
+        "description": "Harmful use of alcohol"
+    },
+    {
+        "code": "F32",
+        "description": "Depressive episode"
+    },
+    {
+        "code": "F43.1",
+        "description": "Post-traumatic stress disorder"
+    },
+    {
+        "code": "G40",
+        "description": "Epilepsy"
+    },
+    {
+        "code": "G43",
+        "description": "Migraine"
+    },
+    {
+        "code": "H10",
+        "description": "Conjunctivitis"
+    },
+    {
+        "code": "H26",
+        "description": "Other cataract"
+    },
+    {
+        "code": "H54",
+        "description": "Blindness and low vision"
+    },
+    {
+        "code": "I10",
+        "description": "Essential (primary) hypertension"
+    },
+    {
+        "code": "I21",
+        "description": "Acute myocardial infarction"
+    },
+    {
+        "code": "I50",
+        "description": "Heart failure"
+    },
+    {
+        "code": "I63",
+        "description": "Cerebral infarction"
+    },
+    {
+        "code": "I64",
+        "description": "Stroke, not specified"
+    },
+    {
+        "code": "J00",
+        "description": "Acute nasopharyngitis (common cold)"
+    },
+    {
+        "code": "J02.9",
+        "description": "Acute pharyngitis"
+    },
+    {
+        "code": "J06.9",
+        "description": "Acute upper respiratory infection"
+    },
+    {
+        "code": "J18",
+        "description": "Pneumonia"
+    },
+    {
+        "code": "J45",
+        "description": "Asthma"
+    },
+    {
+        "code": "K29.7",
+        "description": "Gastritis"
+    },
+    {
+        "code": "K35",
+        "description": "Acute appendicitis"
+    },
+    {
+        "code": "K74",
+        "description": "Fibrosis and cirrhosis of liver"
+    },
+    {
+        "code": "K80",
+        "description": "Cholelithiasis"
+    },
+    {
+        "code": "K86.1",
+        "description": "Other chronic pancreatitis"
+    },
+    {
+        "code": "L01",
+        "description": "Impetigo"
+    },
+    {
+        "code": "L02",
+        "description": "Cutaneous abscess"
+    },
+    {
+        "code": "L03",
+        "description": "Acute lymphangitis"
+    },
+    {
+        "code": "L20",
+        "description": "Atopic dermatitis"
+    },
+    {
+        "code": "L40",
+        "description": "Psoriasis"
+    },
+    {
+        "code": "M05",
+        "description": "Seropositive rheumatoid arthritis"
+    },
+    {
+        "code": "M10.9",
+        "description": "Gout"
+    },
+    {
+        "code": "M13",
+        "description": "Other arthritis"
+    },
+    {
+        "code": "M54.5",
+        "description": "Low back pain"
+    },
+    {
+        "code": "M79.3",
+        "description": "Panniculitis"
+    },
+    {
+        "code": "N17",
+        "description": "Acute renal failure"
+    },
+    {
+        "code": "N18",
+        "description": "Chronic kidney disease"
+    },
+    {
+        "code": "N39.0",
+        "description": "Urinary tract infection"
+    },
+    {
+        "code": "N40",
+        "description": "Benign prostatic hypertrophy"
+    },
+    {
+        "code": "N72",
+        "description": "Inflammatory disease of cervix"
+    },
+    {
+        "code": "O10",
+        "description": "Pre-existing hypertension in pregnancy"
+    },
+    {
+        "code": "O14",
+        "description": "Gestational hypertension/pre-eclampsia"
+    },
+    {
+        "code": "O20.0",
+        "description": "Threatened abortion"
+    },
+    {
+        "code": "O36.3",
+        "description": "Intrauterine fetal death"
+    },
+    {
+        "code": "O72",
+        "description": "Postpartum haemorrhage"
+    },
+    {
+        "code": "P07",
+        "description": "Disorders relating to short gestation and low birth weight"
+    },
+    {
+        "code": "P22",
+        "description": "Respiratory distress of newborn"
+    },
+    {
+        "code": "P36",
+        "description": "Bacterial sepsis of newborn"
+    },
+    {
+        "code": "P59",
+        "description": "Neonatal jaundice"
+    },
+    {
+        "code": "Q21.0",
+        "description": "Ventricular septal defect"
+    },
+    {
+        "code": "R00.1",
+        "description": "Bradycardia"
+    },
+    {
+        "code": "R05",
+        "description": "Cough"
+    },
+    {
+        "code": "R06.0",
+        "description": "Dyspnoea"
+    },
+    {
+        "code": "R10.4",
+        "description": "Other and unspecified abdominal pain"
+    },
+    {
+        "code": "R11",
+        "description": "Nausea and vomiting"
+    },
+    {
+        "code": "R50.9",
+        "description": "Fever of unknown origin"
+    },
+    {
+        "code": "R51",
+        "description": "Headache"
+    },
+    {
+        "code": "R55",
+        "description": "Syncope and collapse"
+    },
+    {
+        "code": "R73.0",
+        "description": "Impaired fasting glucose"
+    },
+    {
+        "code": "R73.09",
+        "description": "Hyperglycaemia"
+    },
+    {
+        "code": "S06.0",
+        "description": "Concussion"
+    },
+    {
+        "code": "S09.9",
+        "description": "Unspecified injury of head"
+    },
+    {
+        "code": "S72",
+        "description": "Fracture of femur"
+    },
+    {
+        "code": "T14.1",
+        "description": "Open wound of unspecified body region"
+    },
+    {
+        "code": "T36.0",
+        "description": "Poisoning by penicillins"
+    },
+    {
+        "code": "T63.4",
+        "description": "Venom of snakes"
+    },
+    {
+        "code": "U07.1",
+        "description": "COVID-19 (virus identified)"
+    },
+    {
+        "code": "Z23",
+        "description": "Encounter for immunization"
+    },
+    {
+        "code": "Z30.0",
+        "description": "Encounter for contraceptive management"
+    },
+    {
+        "code": "Z34",
+        "description": "Supervision of normal pregnancy"
+    }
+]

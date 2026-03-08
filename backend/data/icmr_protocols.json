@@ -1,0 +1,1113 @@
+{
+    "upper respiratory infection": {
+        "medications": [
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever and pain relief"
+            },
+            {
+                "name": "Cetirizine",
+                "dosage": "10mg",
+                "frequency": "Once daily at night",
+                "duration": "5 days",
+                "purpose": "Runny nose and sneezing"
+            }
+        ],
+        "home_care": [
+            "Rest and drink 8+ glasses of water daily",
+            "Steam inhalation twice daily",
+            "Gargle with warm salt water 3 times daily",
+            "Avoid cold foods and drinks"
+        ],
+        "when_to_seek_help": [
+            "Fever above 103°F for more than 2 days",
+            "Difficulty breathing",
+            "Symptoms worsening after 5 days",
+            "Chest pain"
+        ],
+        "prevention": [
+            "Wash hands frequently",
+            "Avoid close contact with infected people",
+            "Cover mouth when coughing"
+        ]
+    },
+    "malaria": {
+        "medications": [
+            {
+                "name": "Artemether-Lumefantrine",
+                "dosage": "80/480mg",
+                "frequency": "Twice daily",
+                "duration": "3 days",
+                "purpose": "Antimalarial treatment"
+            },
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "3 days",
+                "purpose": "Fever control"
+            }
+        ],
+        "home_care": [
+            "Rest in mosquito-free environment",
+            "Drink fluids to prevent dehydration",
+            "Use fever sponging",
+            "Monitor temperature every 4 hours"
+        ],
+        "when_to_seek_help": [
+            "Convulsions or loss of consciousness",
+            "Unable to take oral medication",
+            "Fever persisting after 48 hours of treatment",
+            "Severe vomiting",
+            "Jaundice"
+        ],
+        "prevention": [
+            "Sleep under insecticide-treated bed nets",
+            "Use mosquito repellents",
+            "Clear stagnant water near home",
+            "Wear long-sleeved clothing at night"
+        ]
+    },
+    "typhoid": {
+        "medications": [
+            {
+                "name": "Azithromycin",
+                "dosage": "500mg",
+                "frequency": "Once daily",
+                "duration": "7 days",
+                "purpose": "Primary antibiotic for typhoid"
+            },
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever control"
+            }
+        ],
+        "home_care": [
+            "Drink only boiled or bottled water",
+            "Eat soft, easily digestible foods",
+            "Rest completely",
+            "Wash hands before eating"
+        ],
+        "when_to_seek_help": [
+            "Severe abdominal pain or distension",
+            "Bleeding from rectum",
+            "Confusion or altered consciousness",
+            "High fever not responding to medication"
+        ],
+        "prevention": [
+            "Typhoid vaccination",
+            "Safe drinking water",
+            "Thorough hand washing",
+            "Avoid street food during outbreak"
+        ]
+    },
+    "diarrhea": {
+        "medications": [
+            {
+                "name": "ORS (Oral Rehydration Salt)",
+                "dosage": "200ml after each loose stool",
+                "frequency": "After every loose stool",
+                "duration": "Until recovery",
+                "purpose": "Prevent dehydration"
+            },
+            {
+                "name": "Zinc",
+                "dosage": "20mg (children <5 years)",
+                "frequency": "Once daily",
+                "duration": "14 days",
+                "purpose": "Reduce severity and duration"
+            }
+        ],
+        "home_care": [
+            "Drink ORS frequently",
+            "Continue breastfeeding infants",
+            "Eat rice, banana, and curd",
+            "Avoid spicy and oily foods",
+            "Wash hands with soap"
+        ],
+        "when_to_seek_help": [
+            "Blood in stool",
+            "No urine in 8+ hours (dehydration)",
+            "Vomiting prevents ORS intake",
+            "High fever",
+            "Severe abdominal pain",
+            "Infant younger than 6 months"
+        ],
+        "prevention": [
+            "Safe drinking water",
+            "Hand washing with soap after toilet",
+            "Proper food storage",
+            "Clean cooking utensils"
+        ]
+    },
+    "dengue": {
+        "medications": [
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever — DO NOT use aspirin or ibuprofen"
+            },
+            {
+                "name": "ORS",
+                "dosage": "250ml",
+                "frequency": "Every 2 hours",
+                "duration": "Until recovery",
+                "purpose": "Maintain hydration"
+            }
+        ],
+        "home_care": [
+            "Complete bed rest",
+            "Drink 2–3 litres of fluid daily",
+            "Sponge bath for high fever",
+            "Monitor for warning signs",
+            "Papaya leaf extract may help platelet count"
+        ],
+        "when_to_seek_help": [
+            "Platelet count below 100,000",
+            "Bleeding from gums nose or skin",
+            "Severe abdominal pain",
+            "Vomiting blood",
+            "Difficulty breathing",
+            "Rapid deterioration"
+        ],
+        "prevention": [
+            "Eliminate stagnant water (coolers, pots, tyres)",
+            "Use mosquito nets and repellents",
+            "Wear full-sleeve clothes",
+            "Fumigate surroundings"
+        ]
+    },
+    "tuberculosis": {
+        "medications": [
+            {
+                "name": "HRZE (Isoniazid+Rifampicin+Pyrazinamide+Ethambutol)",
+                "dosage": "As per weight-band",
+                "frequency": "Once daily",
+                "duration": "2 months (intensive)",
+                "purpose": "DOTS therapy — intensive phase"
+            },
+            {
+                "name": "HR (Isoniazid+Rifampicin)",
+                "dosage": "As per weight-band",
+                "frequency": "Once daily",
+                "duration": "4 months (continuation)",
+                "purpose": "DOTS therapy — continuation phase"
+            }
+        ],
+        "home_care": [
+            "Do NOT miss doses — take under direct observation (DOTS)",
+            "Wear mask to prevent spread",
+            "Open windows for ventilation",
+            "Eat nutritious food",
+            "Sleep in separate room"
+        ],
+        "when_to_seek_help": [
+            "Coughing blood",
+            "Chest pain",
+            "Shortness of breath",
+            "Side effects of medication (yellow eyes, skin rash, vision changes)"
+        ],
+        "prevention": [
+            "BCG vaccination at birth",
+            "Complete full DOTS course",
+            "Good ventilation",
+            "Nutritious diet",
+            "Contact tracing"
+        ]
+    },
+    "diabetes": {
+        "medications": [
+            {
+                "name": "Metformin",
+                "dosage": "500mg",
+                "frequency": "Twice daily with meals",
+                "duration": "Ongoing",
+                "purpose": "Blood sugar control"
+            },
+            {
+                "name": "Glibenclamide",
+                "dosage": "5mg",
+                "frequency": "Once daily before breakfast",
+                "duration": "Ongoing",
+                "purpose": "Stimulate insulin secretion — if Metformin insufficient"
+            }
+        ],
+        "home_care": [
+            "Eat balanced diet — avoid sugary and refined foods",
+            "Walk 30 minutes daily",
+            "Check blood sugar regularly",
+            "Inspect feet daily for sores",
+            "Avoid smoking and alcohol"
+        ],
+        "when_to_seek_help": [
+            "Blood sugar above 300 mg/dL",
+            "Loss of consciousness",
+            "Severe vomiting",
+            "Foot ulcer or wound",
+            "Blurred vision",
+            "Chest pain"
+        ],
+        "prevention": [
+            "Healthy diet low in sugar and refined carbs",
+            "Regular physical activity",
+            "Maintain healthy weight",
+            "Annual blood sugar screening after age 30"
+        ]
+    },
+    "hypertension": {
+        "medications": [
+            {
+                "name": "Amlodipine",
+                "dosage": "5mg",
+                "frequency": "Once daily",
+                "duration": "Ongoing",
+                "purpose": "Blood pressure control"
+            },
+            {
+                "name": "Enalapril",
+                "dosage": "5mg",
+                "frequency": "Once daily",
+                "duration": "Ongoing",
+                "purpose": "Blood pressure control (ACE inhibitor)"
+            }
+        ],
+        "home_care": [
+            "Reduce salt intake to less than 5g/day",
+            "Exercise 30 minutes daily",
+            "Quit smoking",
+            "Limit alcohol",
+            "Manage stress through relaxation",
+            "Monitor BP at home if possible"
+        ],
+        "when_to_seek_help": [
+            "BP above 180/110 with headache or chest pain",
+            "Vision changes",
+            "Difficulty speaking or walking",
+            "Severe headache",
+            "Shortness of breath"
+        ],
+        "prevention": [
+            "Low-salt diet",
+            "Regular physical activity",
+            "Healthy weight",
+            "Avoid alcohol",
+            "Annual BP screening above age 30"
+        ]
+    },
+    "anemia": {
+        "medications": [
+            {
+                "name": "Ferrous Sulphate",
+                "dosage": "200mg",
+                "frequency": "Twice daily",
+                "duration": "3 months",
+                "purpose": "Iron supplementation"
+            },
+            {
+                "name": "Folic Acid",
+                "dosage": "5mg",
+                "frequency": "Once daily",
+                "duration": "3 months",
+                "purpose": "Folate supplementation"
+            }
+        ],
+        "home_care": [
+            "Eat iron-rich foods: green leafy vegetables, lentils, jaggery, meat",
+            "Eat vitamin C foods with meals to improve iron absorption",
+            "Avoid tea/coffee with meals — reduces iron absorption",
+            "Cook in iron vessels"
+        ],
+        "when_to_seek_help": [
+            "Fainting or dizziness",
+            "Chest pain with shortness of breath",
+            "Haemoglobin below 7g/dL",
+            "Pregnancy with severe anaemia"
+        ],
+        "prevention": [
+            "Eat balanced diet with iron-rich foods",
+            "Deworm children every 6 months",
+            "Antenatal iron-folic acid supplements in pregnancy",
+            "Food fortification (fortified salt, rice)"
+        ]
+    },
+    "pneumonia": {
+        "medications": [
+            {
+                "name": "Amoxicillin",
+                "dosage": "500mg (adults) / 40mg/kg/day (children)",
+                "frequency": "Three times daily",
+                "duration": "7 days",
+                "purpose": "Antibiotic therapy"
+            },
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever control"
+            }
+        ],
+        "home_care": [
+            "Bed rest in well-ventilated room",
+            "Drink extra fluids",
+            "Deep breathing exercises",
+            "Sit upright to ease breathing",
+            "Complete full antibiotic course"
+        ],
+        "when_to_seek_help": [
+            "Oxygen saturation below 90%",
+            "Breathing rate above 30/min",
+            "Not improving after 48 hours of antibiotics",
+            "Coughing blood",
+            "Confusion"
+        ],
+        "prevention": [
+            "PCV (pneumococcal) and Hib vaccines",
+            "Avoid indoor pollution (clean cooking fuel)",
+            "Breastfeed infants exclusively for 6 months",
+            "Treat malnutrition"
+        ]
+    },
+    "fever": {
+        "medications": [
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg (adults) 15mg/kg (children)",
+                "frequency": "Every 6 hours",
+                "duration": "3 days",
+                "purpose": "Fever reduction"
+            },
+            {
+                "name": "ORS",
+                "dosage": "250ml",
+                "frequency": "Every 2 hours",
+                "duration": "Until fever resolves",
+                "purpose": "Prevent dehydration"
+            }
+        ],
+        "home_care": [
+            "Rest and drink plenty of fluids",
+            "Sponge bath with lukewarm water",
+            "Light clothing",
+            "Monitor temperature every 4 hours",
+            "Investigate cause if fever persists"
+        ],
+        "when_to_seek_help": [
+            "Fever above 104°F (40°C)",
+            "Fever persisting more than 3 days",
+            "Rash with fever",
+            "Neck stiffness",
+            "Convulsions",
+            "Infant below 3 months with any fever"
+        ],
+        "prevention": [
+            "Good hygiene",
+            "Vaccinations up to date",
+            "Safe drinking water",
+            "Prompt treatment of infections"
+        ]
+    },
+    "chickenpox": {
+        "medications": [
+            {
+                "name": "Calamine Lotion",
+                "dosage": "Apply to rash",
+                "frequency": "3 times daily",
+                "duration": "7–10 days",
+                "purpose": "Itch relief"
+            },
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever — DO NOT use aspirin in children"
+            }
+        ],
+        "home_care": [
+            "Isolate from school/work for 5 days after rash appears",
+            "Cut fingernails short to prevent scratching",
+            "Wear loose cotton clothing",
+            "Bathe daily with mild soap",
+            "Avoid scratching blisters"
+        ],
+        "when_to_seek_help": [
+            "Blisters appear on eyes",
+            "High fever above 104°F",
+            "Severe headache or stiff neck",
+            "Infected blisters (pus/red spreading skin)",
+            "Breathing difficulty"
+        ],
+        "prevention": [
+            "Varicella vaccination (2 doses)",
+            "Avoid contact with infected persons",
+            "Do not burst blisters"
+        ]
+    },
+    "measles": {
+        "medications": [
+            {
+                "name": "Vitamin A",
+                "dosage": "200,000 IU",
+                "frequency": "Once daily",
+                "duration": "2 days",
+                "purpose": "Reduce complications"
+            },
+            {
+                "name": "Paracetamol",
+                "dosage": "15mg/kg children",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever control"
+            }
+        ],
+        "home_care": [
+            "Isolate patient to prevent spread",
+            "Keep eyes clean with saline",
+            "Ensure adequate nutrition",
+            "Rest in dark room if eye sensitivity",
+            "Drink plenty of fluids"
+        ],
+        "when_to_seek_help": [
+            "Ear pain or discharge",
+            "Fast breathing or chest indrawing",
+            "Severe mouth ulcers preventing eating",
+            "Convulsions",
+            "Very high fever"
+        ],
+        "prevention": [
+            "MR vaccination at 9 months and 15–18 months",
+            "Report cases to health department",
+            "Ensure 95% community vaccination coverage"
+        ]
+    },
+    "cholera": {
+        "medications": [
+            {
+                "name": "ORS",
+                "dosage": "200ml after each loose stool",
+                "frequency": "Continuously",
+                "duration": "Until recovery",
+                "purpose": "Prevent fatal dehydration"
+            },
+            {
+                "name": "Doxycycline",
+                "dosage": "300mg single dose (adults)",
+                "frequency": "Once",
+                "duration": "Single dose",
+                "purpose": "Reduce duration of illness"
+            }
+        ],
+        "home_care": [
+            "Drink only boiled water",
+            "ORS is life-saving — give continuously",
+            "Notify local health authorities immediately",
+            "Isolate waste disposal"
+        ],
+        "when_to_seek_help": [
+            "Severe dehydration (no urination, sunken eyes)",
+            "Despite ORS unable to keep fluids down",
+            "Confusion",
+            "Rapid deterioration — ALL cholera cases need monitoring"
+        ],
+        "prevention": [
+            "Safe drinking water",
+            "Hand washing with soap after toilet",
+            "Proper sanitation",
+            "Cholera vaccine in high-risk areas",
+            "Safe food handling"
+        ]
+    },
+    "jaundice": {
+        "medications": [
+            {
+                "name": "Avoid all medications unless essential",
+                "dosage": "N/A",
+                "frequency": "N/A",
+                "duration": "Until liver recovers",
+                "purpose": "Protect stressed liver"
+            },
+            {
+                "name": "Vitamin B complex",
+                "dosage": "1 tablet",
+                "frequency": "Once daily",
+                "duration": "2 weeks",
+                "purpose": "Support liver recovery"
+            }
+        ],
+        "home_care": [
+            "Complete rest",
+            "High carbohydrate diet: rice, fruits, potatoes",
+            "Avoid fatty and spicy food",
+            "Avoid alcohol completely",
+            "Drink glucose water and coconut water",
+            "No herbal or ayurvedic medicines without doctor approval"
+        ],
+        "when_to_seek_help": [
+            "Deep yellow discolouration worsening",
+            "High fever",
+            "Severe abdominal pain",
+            "Confusion or altered consciousness",
+            "Blood in vomit or stool",
+            "Unable to eat for more than 2 days"
+        ],
+        "prevention": [
+            "Hepatitis A and B vaccination",
+            "Safe drinking water",
+            "Avoid sharing needles",
+            "Blood safety measures"
+        ]
+    },
+    "appendicitis": {
+        "medications": [
+            {
+                "name": "Refer immediately — do not give painkillers before surgical review",
+                "dosage": "N/A",
+                "frequency": "N/A",
+                "duration": "N/A",
+                "purpose": "Painkillers can mask perforation signs"
+            }
+        ],
+        "home_care": [
+            "Do NOT eat or drink — NPO (nil per os)",
+            "Do NOT apply heat to abdomen",
+            "Go to hospital emergency immediately"
+        ],
+        "when_to_seek_help": [
+            "ALL cases of suspected appendicitis — EMERGENCY REFERRAL REQUIRED",
+            "Do not delay — perforation can be fatal"
+        ],
+        "prevention": [
+            "High-fibre diet may reduce risk",
+            "Prompt treatment of abdominal infections"
+        ]
+    },
+    "migraine": {
+        "medications": [
+            {
+                "name": "Sumatriptan",
+                "dosage": "50mg",
+                "frequency": "At onset of headache",
+                "duration": "Single dose — may repeat after 2 hours",
+                "purpose": "Abort migraine attack"
+            },
+            {
+                "name": "Ibuprofen",
+                "dosage": "400mg",
+                "frequency": "Every 8 hours",
+                "duration": "2–3 days",
+                "purpose": "Pain relief"
+            }
+        ],
+        "home_care": [
+            "Rest in quiet dark room",
+            "Apply cold compress to forehead",
+            "Stay hydrated",
+            "Avoid known triggers (strong smells, bright lights, stress)",
+            "Keep headache diary"
+        ],
+        "when_to_seek_help": [
+            "Worst headache of life — sudden onset",
+            "Headache with fever and stiff neck",
+            "Headache after head injury",
+            "New neurological symptoms (weakness, visual loss)",
+            "Vomiting preventing oral medication"
+        ],
+        "prevention": [
+            "Regular sleep schedule",
+            "Avoid triggers: alcohol caffeine stress",
+            "Prophylactic medication (propranolol/topiramate) if >4 attacks/month",
+            "Stay hydrated"
+        ]
+    },
+    "arthritis": {
+        "medications": [
+            {
+                "name": "Ibuprofen",
+                "dosage": "400mg",
+                "frequency": "Three times daily with food",
+                "duration": "2 weeks then review",
+                "purpose": "Pain and inflammation"
+            },
+            {
+                "name": "Calcium + Vitamin D3",
+                "dosage": "500mg + 400IU",
+                "frequency": "Once daily",
+                "duration": "Ongoing",
+                "purpose": "Joint and bone support"
+            }
+        ],
+        "home_care": [
+            "Apply warm compress to stiff joints (morning)",
+            "Apply cold compress for inflamed swollen joints",
+            "Gentle exercise and stretching",
+            "Reduce weight if overweight",
+            "Avoid prolonged standing"
+        ],
+        "when_to_seek_help": [
+            "Joint swelling with fever",
+            "Unable to bear weight",
+            "Multiple joints affected suddenly",
+            "Suspected rheumatoid (symmetrical joints)",
+            "No improvement after 2 weeks"
+        ],
+        "prevention": [
+            "Maintain healthy weight",
+            "Regular low-impact exercise",
+            "Adequate calcium and vitamin D",
+            "Avoid joint injuries"
+        ]
+    },
+    "asthma": {
+        "medications": [
+            {
+                "name": "Salbutamol inhaler",
+                "dosage": "2–4 puffs",
+                "frequency": "As needed for symptoms",
+                "duration": "Ongoing — rescue inhaler",
+                "purpose": "Relieve acute bronchospasm"
+            },
+            {
+                "name": "Budesonide inhaler",
+                "dosage": "200 mcg",
+                "frequency": "Twice daily",
+                "duration": "Ongoing",
+                "purpose": "Preventive controller therapy"
+            }
+        ],
+        "home_care": [
+            "Identify and avoid triggers (dust, smoke, cold air, pets)",
+            "Keep inhaler always accessible",
+            "Use spacer device with inhaler",
+            "Practice breathing exercises",
+            "Avoid indoor air pollution"
+        ],
+        "when_to_seek_help": [
+            "Unable to speak full sentences due to breathlessness",
+            "Oxygen saturation below 92%",
+            "No relief after 4 puffs salbutamol",
+            "Lips or fingernails turning blue"
+        ],
+        "prevention": [
+            "Avoid known triggers",
+            "Annual flu vaccine",
+            "No smoking indoors",
+            "Regular controller inhaler even when feeling well"
+        ]
+    },
+    "conjunctivitis": {
+        "medications": [
+            {
+                "name": "Chloramphenicol eye drops",
+                "dosage": "1–2 drops",
+                "frequency": "Every 4 hours",
+                "duration": "5–7 days",
+                "purpose": "Bacterial conjunctivitis treatment"
+            },
+            {
+                "name": "Olopatadine eye drops",
+                "dosage": "1 drop",
+                "frequency": "Twice daily",
+                "duration": "5 days",
+                "purpose": "Allergic conjunctivitis"
+            }
+        ],
+        "home_care": [
+            "Clean eyes with clean cotton dipped in saline",
+            "Separate face towels",
+            "Do not share eye drops",
+            "Avoid rubbing eyes",
+            "Stay away from school for 48 hours after starting treatment"
+        ],
+        "when_to_seek_help": [
+            "Severe eye pain",
+            "Vision changes",
+            "Very swollen eyelids",
+            "No improvement after 3 days",
+            "Symptoms in newborns"
+        ],
+        "prevention": [
+            "Frequent hand washing",
+            "Avoid touching eyes with unwashed hands",
+            "Do not share towels or eye makeup",
+            "Protect eyes from dust and chlorine"
+        ]
+    },
+    "scabies": {
+        "medications": [
+            {
+                "name": "Permethrin 5% cream",
+                "dosage": "Apply all over body below neck",
+                "frequency": "Once — wash off after 8–14 hours",
+                "duration": "Repeat in 1 week",
+                "purpose": "Kill scabies mite"
+            },
+            {
+                "name": "Antihistamine (Cetirizine)",
+                "dosage": "10mg",
+                "frequency": "Once daily at night",
+                "duration": "2 weeks",
+                "purpose": "Relieve itch"
+            }
+        ],
+        "home_care": [
+            "Wash all clothes, bedding, and towels in hot water on day of treatment",
+            "Treat all household members simultaneously",
+            "Trim fingernails",
+            "Vacuum upholstery"
+        ],
+        "when_to_seek_help": [
+            "Secondary skin infection (pus, spreading redness)",
+            "Norwegian (crusted) scabies in immunocompromised",
+            "Treatment failure after 2 courses"
+        ],
+        "prevention": [
+            "Avoid skin-to-skin contact with infected person",
+            "Do not share clothing or bedding",
+            "Prompt treatment of all household contacts"
+        ]
+    },
+    "ringworm": {
+        "medications": [
+            {
+                "name": "Clotrimazole 1% cream",
+                "dosage": "Apply thin layer to affected area",
+                "frequency": "Twice daily",
+                "duration": "2–4 weeks",
+                "purpose": "Antifungal treatment"
+            },
+            {
+                "name": "Fluconazole",
+                "dosage": "150mg weekly",
+                "frequency": "Once weekly",
+                "duration": "4 weeks",
+                "purpose": "Oral antifungal for widespread or scalp infection"
+            }
+        ],
+        "home_care": [
+            "Keep affected area clean and dry",
+            "Wear loose cotton clothing",
+            "Do not share combs, towels, or clothing",
+            "Wash hands after touching affected area"
+        ],
+        "when_to_seek_help": [
+            "Spreading despite treatment",
+            "Scalp infection with hair loss",
+            "Nail involvement",
+            "Immunocompromised patient"
+        ],
+        "prevention": [
+            "Keep skin dry especially skin folds",
+            "Avoid sharing personal items",
+            "Wash hands after contact with animals"
+        ]
+    },
+    "worm infestation": {
+        "medications": [
+            {
+                "name": "Albendazole",
+                "dosage": "400mg single dose (adults and children >2 years)",
+                "frequency": "Once",
+                "duration": "Single dose — repeat in 2 weeks for some worms",
+                "purpose": "Deworm"
+            },
+            {
+                "name": "Mebendazole",
+                "dosage": "500mg single dose",
+                "frequency": "Once",
+                "duration": "Single dose",
+                "purpose": "Alternative deworm"
+            }
+        ],
+        "home_care": [
+            "Wash hands before meals and after toilet",
+            "Keep fingernails short and clean",
+            "Eat home-cooked well-washed food",
+            "Wear footwear outdoors"
+        ],
+        "when_to_seek_help": [
+            "Severe abdominal pain",
+            "Worms visible in vomit",
+            "Intestinal obstruction signs",
+            "Failure to gain weight in child despite eating well"
+        ],
+        "prevention": [
+            "National deworming day twice yearly",
+            "Wash vegetables and fruits",
+            "Safe sanitation and toilets",
+            "Hand hygiene",
+            "Footwear to prevent hookworm"
+        ]
+    },
+    "malnutrition": {
+        "medications": [
+            {
+                "name": "RUTF (Plumpy Nut)",
+                "dosage": "92g sachet per 10kg body weight",
+                "frequency": "3 times daily",
+                "duration": "Until weight-for-height normalises",
+                "purpose": "Therapeutic feeding for SAM"
+            },
+            {
+                "name": "Amoxicillin",
+                "dosage": "40mg/kg/day",
+                "frequency": "Twice daily",
+                "duration": "7 days",
+                "purpose": "Treat concurrent infection (all SAM children)"
+            }
+        ],
+        "home_care": [
+            "Feed frequently — every 3 hours minimum",
+            "Kangaroo mother care for LBW infants",
+            "Ensure family gets food support",
+            "MUAC monitoring monthly"
+        ],
+        "when_to_seek_help": [
+            "MUAC below 11.5cm",
+            "Bilateral pitting oedema",
+            "Medical complications (pneumonia, diarrhoea)",
+            "Child not responding to RUTF after 2 weeks"
+        ],
+        "prevention": [
+            "Exclusive breastfeeding for 6 months",
+            "Timely complementary feeding from 6 months",
+            "Regular growth monitoring under ICDS",
+            "Iron-folic acid supplements in pregnancy"
+        ]
+    },
+    "dehydration": {
+        "medications": [
+            {
+                "name": "ORS",
+                "dosage": "75ml/kg over 4 hours (moderate dehydration)",
+                "frequency": "Continuously",
+                "duration": "Until rehydrated",
+                "purpose": "Replace fluids and electrolytes"
+            },
+            {
+                "name": "Zinc",
+                "dosage": "20mg children under 5",
+                "frequency": "Once daily",
+                "duration": "14 days",
+                "purpose": "Reduce diarrhoea duration"
+            }
+        ],
+        "home_care": [
+            "Prepare ORS: 1 litre boiled water + 1 tsp salt + 8 tsp sugar",
+            "Give small frequent sips if vomiting",
+            "Continue breastfeeding",
+            "Monitor urine colour (should be pale yellow)"
+        ],
+        "when_to_seek_help": [
+            "No urination for 8+ hours",
+            "Sunken eyes",
+            "Very dry mouth and inability to drink",
+            "Loss of consciousness",
+            "Rapid breathing"
+        ],
+        "prevention": [
+            "Prevent diarrhoea (hand hygiene, safe water)",
+            "Maintain fluid intake during hot weather and exercise",
+            "Start ORS early at first sign of diarrhoea"
+        ]
+    },
+    "urinary tract infection": {
+        "medications": [
+            {
+                "name": "Nitrofurantoin",
+                "dosage": "100mg",
+                "frequency": "Twice daily",
+                "duration": "5 days (women)",
+                "purpose": "First-line antibiotic for UTI"
+            },
+            {
+                "name": "Trimethoprim-Sulfamethoxazole",
+                "dosage": "160/800mg",
+                "frequency": "Twice daily",
+                "duration": "3 days",
+                "purpose": "Alternative antibiotic"
+            }
+        ],
+        "home_care": [
+            "Drink 2–3 litres of water daily",
+            "Empty bladder frequently — do not hold urine",
+            "Wipe front to back after toilet",
+            "Avoid tight synthetic underwear",
+            "Urinate after sexual intercourse"
+        ],
+        "when_to_seek_help": [
+            "Fever and back/flank pain (kidney infection)",
+            "Blood in urine",
+            "Pregnancy with UTI",
+            "Symptoms in men",
+            "Recurrent UTI (more than 2/year)"
+        ],
+        "prevention": [
+            "Good hydration",
+            "Good hygiene",
+            "Avoid harsh soaps in genital area",
+            "Cotton underwear"
+        ]
+    },
+    "skin allergy": {
+        "medications": [
+            {
+                "name": "Cetirizine",
+                "dosage": "10mg",
+                "frequency": "Once daily at night",
+                "duration": "1–2 weeks",
+                "purpose": "Relieve itch and allergic reaction"
+            },
+            {
+                "name": "Betamethasone 0.1% cream",
+                "dosage": "Apply thin layer",
+                "frequency": "Twice daily",
+                "duration": "7 days only",
+                "purpose": "Reduce local inflammation"
+            }
+        ],
+        "home_care": [
+            "Identify and avoid trigger (food, detergent, plant, metal)",
+            "Apply cold compress to itchy area",
+            "Use mild fragrance-free soap",
+            "Wear cotton clothing",
+            "Do not scratch"
+        ],
+        "when_to_seek_help": [
+            "Swelling of face lips or throat (anaphylaxis — EMERGENCY)",
+            "Widespread blistering rash",
+            "Rash with fever",
+            "No improvement in 2 weeks"
+        ],
+        "prevention": [
+            "Avoid known allergens",
+            "Use hypoallergenic products",
+            "Maintain skin moisturised with fragrance-free moisturiser"
+        ]
+    },
+    "food poisoning": {
+        "medications": [
+            {
+                "name": "ORS",
+                "dosage": "200ml after each episode of vomiting or diarrhoea",
+                "frequency": "Continuously",
+                "duration": "Until recovery",
+                "purpose": "Prevent dehydration"
+            },
+            {
+                "name": "Metoclopramide",
+                "dosage": "10mg",
+                "frequency": "Three times daily",
+                "duration": "2 days",
+                "purpose": "Reduce nausea and vomiting"
+            }
+        ],
+        "home_care": [
+            "Rest and avoid solid food for first 6 hours",
+            "Gradually reintroduce bland foods (rice, banana, toast)",
+            "Stay with clear liquids initially",
+            "Avoid dairy and fatty foods during recovery"
+        ],
+        "when_to_seek_help": [
+            "Unable to keep any fluids down for 8+ hours",
+            "Blood in vomit or stool",
+            "Fever above 38.5°C",
+            "Suspected botulism (difficulty swallowing or seeing)",
+            "Group outbreak"
+        ],
+        "prevention": [
+            "Cook food thoroughly",
+            "Store food at correct temperatures",
+            "Refrigerate leftovers within 2 hours",
+            "Wash hands before cooking",
+            "Avoid raw eggs and undercooked meat"
+        ]
+    },
+    "covid-19": {
+        "medications": [
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever and body ache"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "1000mg",
+                "frequency": "Once daily",
+                "duration": "2 weeks",
+                "purpose": "Immune support"
+            }
+        ],
+        "home_care": [
+            "Isolate in separate well-ventilated room for 5 days",
+            "Wear mask when near others",
+            "Monitor oxygen saturation with pulse oximeter if available",
+            "Drink warm fluids",
+            "Rest completely",
+            "Inform all close contacts"
+        ],
+        "when_to_seek_help": [
+            "Oxygen saturation below 94%",
+            "Breathing difficulty at rest",
+            "Chest pain",
+            "Confusion",
+            "Bluish lips or face",
+            "Cannot stand or speak in full sentences"
+        ],
+        "prevention": [
+            "COVID-19 vaccination (all doses + booster)",
+            "Wear N95 mask in crowded areas",
+            "Hand hygiene",
+            "Room ventilation",
+            "Stay home when unwell"
+        ]
+    },
+    "influenza": {
+        "medications": [
+            {
+                "name": "Oseltamivir (Tamiflu)",
+                "dosage": "75mg",
+                "frequency": "Twice daily",
+                "duration": "5 days (within 48 hrs of symptoms)",
+                "purpose": "Antiviral — reduces severity"
+            },
+            {
+                "name": "Paracetamol",
+                "dosage": "500mg",
+                "frequency": "Every 6 hours",
+                "duration": "5 days",
+                "purpose": "Fever and body ache"
+            }
+        ],
+        "home_care": [
+            "Rest at home — avoid work or school for 5 days",
+            "Drink warm fluids",
+            "Steam inhalation",
+            "Gargle with warm salt water",
+            "Isolate from high-risk family members (elderly, infants, pregnant)"
+        ],
+        "when_to_seek_help": [
+            "Breathing difficulty",
+            "Persistent chest pain",
+            "Confusion",
+            "Severe or persistent vomiting",
+            "High-risk patients: elderly, pregnant, immunocompromised"
+        ],
+        "prevention": [
+            "Annual influenza vaccine",
+            "Hand hygiene",
+            "Cover cough and sneeze",
+            "Avoid crowds during flu season"
+        ]
+    }
+}

@@ -1,0 +1,212 @@
+[
+    {
+        "drug1": "Warfarin",
+        "drug2": "Aspirin",
+        "severity": "major",
+        "effect": "Increased bleeding risk — avoid combination; if necessary monitor INR closely",
+        "mechanism": "Additive anticoagulant and antiplatelet effects"
+    },
+    {
+        "drug1": "Metformin",
+        "drug2": "Alcohol",
+        "severity": "major",
+        "effect": "Lactic acidosis risk; advise complete abstinence",
+        "mechanism": "Alcohol inhibits hepatic lactate clearance"
+    },
+    {
+        "drug1": "ACE Inhibitor",
+        "drug2": "Potassium supplement",
+        "severity": "major",
+        "effect": "Hyperkalaemia — can cause fatal arrhythmias; monitor K+ weekly initially",
+        "mechanism": "ACEi reduces aldosterone-mediated potassium excretion"
+    },
+    {
+        "drug1": "Fluoroquinolone",
+        "drug2": "Antacid (Mg/Al)",
+        "severity": "moderate",
+        "effect": "Reduced antibiotic absorption by up to 90%; take antibiotic 2h before or 6h after antacid",
+        "mechanism": "Chelation of fluoroquinolone by divalent cations"
+    },
+    {
+        "drug1": "Metronidazole",
+        "drug2": "Alcohol",
+        "severity": "major",
+        "effect": "Disulfiram-like reaction: flushing, vomiting, hypotension; avoid alcohol during and 48h after treatment",
+        "mechanism": "Metronidazole inhibits acetaldehyde dehydrogenase"
+    },
+    {
+        "drug1": "Rifampicin",
+        "drug2": "Oral Contraceptive",
+        "severity": "major",
+        "effect": "OCP failure — rifampicin is a potent CYP3A4 inducer; advise additional barrier contraception",
+        "mechanism": "Enzyme induction increases oestrogen metabolism"
+    },
+    {
+        "drug1": "Cotrimoxazole",
+        "drug2": "Methotrexate",
+        "severity": "major",
+        "effect": "Severe bone marrow suppression; avoid combination",
+        "mechanism": "Additive folate antagonism"
+    },
+    {
+        "drug1": "Phenytoin",
+        "drug2": "Valproate",
+        "severity": "moderate",
+        "effect": "Complex interaction: valproate displaces phenytoin and inhibits its metabolism; monitor levels",
+        "mechanism": "Protein binding displacement + CYP2C9 inhibition"
+    },
+    {
+        "drug1": "Amiodarone",
+        "drug2": "Digoxin",
+        "severity": "major",
+        "effect": "Digoxin toxicity — reduce digoxin dose by 50% when starting amiodarone; monitor levels",
+        "mechanism": "Amiodarone inhibits P-glycoprotein and CYP3A4"
+    },
+    {
+        "drug1": "Clarithromycin",
+        "drug2": "Simvastatin",
+        "severity": "major",
+        "effect": "Risk of myopathy and rhabdomyolysis; use pravastatin instead or hold statin during antibiotic course",
+        "mechanism": "CYP3A4 inhibition raises simvastatin plasma levels"
+    },
+    {
+        "drug1": "SSRI",
+        "drug2": "Tramadol",
+        "severity": "major",
+        "effect": "Serotonin syndrome: agitation, hyperthermia, clonus; avoid combination",
+        "mechanism": "Additive serotonergic effects"
+    },
+    {
+        "drug1": "Ciprofloxacin",
+        "drug2": "Theophylline",
+        "severity": "major",
+        "effect": "Theophylline toxicity (seizures, arrhythmias); reduce theophylline dose and monitor levels",
+        "mechanism": "CYP1A2 inhibition by ciprofloxacin"
+    },
+    {
+        "drug1": "NSAIDs",
+        "drug2": "ACE Inhibitor",
+        "severity": "moderate",
+        "effect": "Reduced antihypertensive efficacy and acute kidney injury risk; monitor BP and renal function",
+        "mechanism": "NSAIDs blunt prostaglandin-mediated afferent arteriole dilation"
+    },
+    {
+        "drug1": "Chloroquine",
+        "drug2": "Amiodarone",
+        "severity": "major",
+        "effect": "QT prolongation and risk of torsades de pointes; avoid combination",
+        "mechanism": "Additive QT-prolonging effects"
+    },
+    {
+        "drug1": "Isoniazid",
+        "drug2": "Phenytoin",
+        "severity": "major",
+        "effect": "Phenytoin toxicity; monitor phenytoin levels and reduce dose if needed",
+        "mechanism": "Isoniazid inhibits CYP2C19 reducing phenytoin clearance"
+    },
+    {
+        "drug1": "Doxycycline",
+        "drug2": "Iron supplement",
+        "severity": "moderate",
+        "effect": "Reduced doxycycline absorption; take 3h apart",
+        "mechanism": "Iron chelates doxycycline in gut"
+    },
+    {
+        "drug1": "Amlodipine",
+        "drug2": "Simvastatin",
+        "severity": "moderate",
+        "effect": "Increased risk of myopathy; limit simvastatin to 20mg/day with amlodipine",
+        "mechanism": "CYP3A4 inhibition by amlodipine"
+    },
+    {
+        "drug1": "Lithium",
+        "drug2": "Ibuprofen",
+        "severity": "major",
+        "effect": "Lithium toxicity; avoid NSAIDs in patients on lithium, use paracetamol instead",
+        "mechanism": "NSAIDs reduce renal lithium clearance"
+    },
+    {
+        "drug1": "Salbutamol",
+        "drug2": "Beta-blocker",
+        "severity": "moderate",
+        "effect": "Mutual antagonism; beta-blockers blunt bronchodilatory response and may worsen bronchospasm",
+        "mechanism": "Pharmacodynamic antagonism at beta-2 receptors"
+    },
+    {
+        "drug1": "Insulin",
+        "drug2": "Alcohol",
+        "severity": "moderate",
+        "effect": "Hypoglycaemia risk due to alcohol-induced impaired gluconeogenesis; educate patients",
+        "mechanism": "Ethanol inhibits gluconeogensis"
+    },
+    {
+        "drug1": "Methotrexate",
+        "drug2": "Amoxicillin",
+        "severity": "moderate",
+        "effect": "Reduced methotrexate excretion; monitor for toxicity in high-dose regimens",
+        "mechanism": "Competition for renal tubular secretion"
+    },
+    {
+        "drug1": "Clopidogrel",
+        "drug2": "Omeprazole",
+        "severity": "moderate",
+        "effect": "Reduced antiplatelet effect of clopidogrel; use pantoprazole instead",
+        "mechanism": "Omeprazole inhibits CYP2C19 reducing clopidogrel activation"
+    },
+    {
+        "drug1": "Sildenafil",
+        "drug2": "Nitrates",
+        "severity": "major",
+        "effect": "Severe hypotension; contraindicated — do not co-administer",
+        "mechanism": "Additive cGMP-mediated vasodilation"
+    },
+    {
+        "drug1": "Aminoglycosides",
+        "drug2": "Furosemide",
+        "severity": "major",
+        "effect": "Additive ototoxicity and nephrotoxicity; monitor hearing and renal function closely",
+        "mechanism": "Both agents damage renal tubules and cochlear hair cells"
+    },
+    {
+        "drug1": "Ketoconazole",
+        "drug2": "Midazolam",
+        "severity": "major",
+        "effect": "Profoundly increased midazolam levels causing prolonged sedation; avoid or use very low dose",
+        "mechanism": "CYP3A4 inhibition"
+    },
+    {
+        "drug1": "Fluconazole",
+        "drug2": "Warfarin",
+        "severity": "major",
+        "effect": "INR may double or triple; halve warfarin dose and monitor INR closely",
+        "mechanism": "CYP2C9 inhibition reduces warfarin clearance"
+    },
+    {
+        "drug1": "Quinolones",
+        "drug2": "NSAIDs",
+        "severity": "moderate",
+        "effect": "Increased seizure risk in susceptible patients; avoid in epilepsy",
+        "mechanism": "Quinolones inhibit GABA-A; NSAIDs may potentiate this"
+    },
+    {
+        "drug1": "Carbamazepine",
+        "drug2": "Erythromycin",
+        "severity": "major",
+        "effect": "Carbamazepine toxicity: diplopia, ataxia, nausea; monitor levels or use alternative antibiotic",
+        "mechanism": "CYP3A4 inhibition increases carbamazepine"
+    },
+    {
+        "drug1": "Digoxin",
+        "drug2": "Furosemide",
+        "severity": "moderate",
+        "effect": "Hypokalaemia from furosemide increases digoxin toxicity risk; supplement potassium",
+        "mechanism": "Hypokalaemia sensitises myocardium to digoxin"
+    },
+    {
+        "drug1": "Phenobarbitone",
+        "drug2": "Rifampicin",
+        "severity": "moderate",
+        "effect": "Reduced phenobarbitone efficacy due to enzyme induction; may need dose increase, monitor",
+        "mechanism": "Rifampicin induces CYP2C19 increasing phenobarbitone clearance"
+    }
+]

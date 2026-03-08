@@ -1,0 +1,144 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: MediConnect AI — FastAPI backend on AWS Lambda + API Gateway
+
+# ── Global defaults ───────────────────────────────────────────────────────────
+Globals:
+  Function:
+    Timeout: 30
+    MemorySize: 1024
+    Environment:
+      Variables:
+        BEDROCK_MODEL_ID: "amazon.nova-pro-v1:0"
+        JWT_ALGORITHM: "HS256"
+        JWT_EXPIRY_HOURS: "24"
+        TWILIO_ACCOUNT_SID: !Ref TwilioAccountSid
+        TWILIO_AUTH_TOKEN: !Ref TwilioAuthToken
+        TWILIO_API_KEY: !Ref TwilioApiKey
+        TWILIO_API_SECRET: !Ref TwilioApiSecret
+
+# ── Parameters (fill via --parameter-overrides or SSM) ───────────────────────
+Parameters:
+  DatabaseUrl:
+    Type: String
+    Description: "PostgreSQL connection string (RDS endpoint)"
+    Default: "postgresql://mediconnect:changeme@localhost:5432/mediconnect"
+  RedisUrl:
+    Type: String
+    Description: "Redis connection string (ElastiCache endpoint)"
+    Default: "redis://localhost:6379"
+  JwtSecretKey:
+    Type: String
+    Description: "JWT signing secret (min 32 chars)"
+    NoEcho: true
+    Default: "changeme_use_a_real_secret_in_prod"
+  S3Bucket:
+    Type: String
+    Description: "S3 bucket name for audio files"
+    Default: "mediconnect-audio"
+  TwilioAccountSid:
+    Type: String
+    Default: ""
+  TwilioAuthToken:
+    Type: String
+    NoEcho: true
+    Default: ""
+  TwilioApiKey:
+    Type: String
+    Default: ""
+  TwilioApiSecret:
+    Type: String
+    NoEcho: true
+    Default: ""
+  TwilioWhatsappNumber:
+    Type: String
+    Default: "whatsapp:+14155238886"
+  GooglePlacesApiKey:
+    Type: String
+    Default: ""
+
+# ── Resources ─────────────────────────────────────────────────────────────────
+Resources:
+
+  # ── API Gateway HTTP API ───────────────────────────────────────────────────
+  MediConnectApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: prod
+      CorsConfiguration:
+        AllowOrigins: ["*"]
+        AllowHeaders: ["*"]
+        AllowMethods: ["*"]
+
+  # ── Lambda Function ────────────────────────────────────────────────────────
+  MediConnectFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: mediconnect-backend:latest   # built from Dockerfile.lambda
+      Architectures:
+        - arm64
+      Events:
+        ApiEvent:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref MediConnectApi
+            Path: /{proxy+}
+            Method: ANY
+        RootEvent:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref MediConnectApi
+            Path: /
+            Method: ANY
+      Environment:
+        Variables:
+          DATABASE_URL: !Ref DatabaseUrl
+          REDIS_URL: !Ref RedisUrl
+          JWT_SECRET_KEY: !Ref JwtSecretKey
+          AWS_S3_BUCKET: !Ref S3Bucket
+          TWILIO_ACCOUNT_SID: !Ref TwilioAccountSid
+          TWILIO_AUTH_TOKEN: !Ref TwilioAuthToken
+          TWILIO_WHATSAPP_NUMBER: !Ref TwilioWhatsappNumber
+          GOOGLE_PLACES_API_KEY: !Ref GooglePlacesApiKey
+      Policies:
+        # Allow Lambda to call Bedrock
+        - Statement:
+            - Effect: Allow
+              Action:
+                - bedrock:InvokeModel
+                - bedrock:InvokeModelWithResponseStream
+              Resource: "*"
+        # Allow Lambda to use Transcribe
+        - Statement:
+            - Effect: Allow
+              Action:
+                - transcribe:StartTranscriptionJob
+                - transcribe:GetTranscriptionJob
+              Resource: "*"
+        # Allow Lambda to read/write S3
+        - S3CrudPolicy:
+            BucketName: !Ref S3Bucket
+        # Allow Lambda to use Amazon Location Service
+        - Statement:
+            - Effect: Allow
+              Action:
+                - geo:SearchPlaceIndexForText
+                - geo:GetPlace
+              Resource: "*"
+    Metadata:
+      Dockerfile: Dockerfile.lambda
+      DockerContext: .
+      DockerTag: latest
+
+  # ── S3 Bucket for audio ────────────────────────────────────────────────────
+
+
+# ── Outputs ───────────────────────────────────────────────────────────────────
+Outputs:
+  ApiEndpoint:
+    Description: "MediConnect API Gateway URL"
+    Value: !Sub "https://${MediConnectApi}.execute-api.${AWS::Region}.amazonaws.com/prod"
+  FunctionArn:
+    Description: "Lambda function ARN"
+    Value: !GetAtt MediConnectFunction.Arn

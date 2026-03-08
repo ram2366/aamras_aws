@@ -1,0 +1,10 @@
+.env
+.git
+.gitignore
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+final_medical_model/
+*.pdf
